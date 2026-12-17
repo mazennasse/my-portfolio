@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mazen Nasser — Backend Developer</title>
+<meta name="description" content="Mazen Nasser — Backend Developer specializing in Node.js, Express and RESTful API architecture. Case studies, process, and projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-bracket">&lt;</span>Mazen Nasser<span class="nav-logo-bracket">/&gt;</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-nav>Home</a>
+      <a href="#about" class="nav-link" data-nav>About</a>
+      <a href="#process" class="nav-link" data-nav>Process</a>
+      <a href="#work" class="nav-link" data-nav>Work</a>
+      <a href="#contact" class="nav-link" data-nav>Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-small nav-cta">Let's talk</a>
+    <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" data-nav-mobile>Home</a>
+  <a href="#about" data-nav-mobile>About</a>
+  <a href="#process" data-nav-mobile>Process</a>
+  <a href="#work" data-nav-mobile>Work</a>
+  <a href="#contact" data-nav-mobile>Contact</a>
+</div>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <p class="eyebrow reveal">BACKEND DEVELOPER — NODE.JS</p>
+    <h1 class="hero-title reveal">
+      Mazen<br><span class="hero-title-italic">Nasser.</span>
+    </h1>
+    <p class="hero-sub reveal">
+      I design and build the APIs other people's apps quietly depend on —
+      authentication, real-time messaging, media storage — engineered
+      to stay correct under pressure, not just demo well.
+    </p>
+
+    <div class="hero-cta reveal">
+      <a href="#work" class="btn btn-primary">View the work</a>
+      <a href="#about" class="btn btn-ghost">About me</a>
+    </div>
+
+    <div class="response-card hero-response reveal" aria-hidden="false">
+      <div class="response-card-bar">
+        <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-green"></span>
+        <span class="response-card-path">GET /mazen-nasser HTTP/1.1</span>
+      </div>
+      <div class="response-card-body">
+<pre><code><span class="tok-status">200 OK</span>
+{
+  <span class="tok-key">"role"</span>: <span class="tok-string">"Backend Developer"</span>,
+  <span class="tok-key">"focus"</span>: <span class="tok-string">"Node.js · Express · TypeScript · NestJS  "</span>,
+  <span class="tok-key">"education"</span>: <span class="tok-string">"CS &amp; AI, Cairo University"</span>,
+  <span class="tok-key">"availability"</span>: <span class="tok-string">"open to opportunities"</span>,
+  <span class="tok-key">"location"</span>: <span class="tok-string">"Cairo, Egypt"</span>
+}</code></pre>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue reveal" aria-label="Scroll to about section">
+    <span>Scroll</span>
+    <span class="scroll-cue-line"></span>
+  </a>
+</section>
+
+<section class="section" id="about">
+  <div class="container">
+    <p class="eyebrow reveal">GET /about</p>
+    <h2 class="section-title reveal">
+      I build the parts of apps<br> nobody notices — <span class="italic">until they break.</span>
+    </h2>
+
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p class="lede">
+          Most people experience software through a button.  
+I live one layer beneath it — in the routes, middleware, and database queries that decide whether it actually works.
+        </p>
+       <p>
+  I'm a Computer Science &amp; AI student at Cairo University, majoring in Information Systems, focused on Backend Development with Node.js and TypeScript.
+</p>
+
+<p>
+  I build backend systems and APIs, with hands-on experience in databases, authentication, and real-time communication. My work includes a Social Media Backend featuring real-time chat, media storage, and API integration.
+</p>
+
+<p>
+  I value clean architecture, maintainable code, and reliable APIs that deliver predictable behavior.
+</p>
+      </div>
+
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <span class="stat-num">1</span>
+          <span class="stat-label">Full backend system shipped<br>end-to-end</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">14+</span>
+          <span class="stat-label">Core backend skills,<br>practiced end-to-end</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">CS&nbsp;+&nbsp;AI</span>
+          <span class="stat-label">Cairo University,<br>Information Systems</span>
+        </div>
+      </div>
+    </div>
+<div class="skills-block reveal">
+
+  <h3 class="skills-block-title">Engineering Stack</h3>
+
+  <div class="skills-groups">
+
+    <div class="skills-group">
+      <p class="skills-group-label">Backend Engineering</p>
+      <div class="pill-row">
+        <span class="pill">Node.js</span>
+        <span class="pill">Express.js</span>
+        <span class="pill">TypeScript</span>
+        <span class="pill">REST APIs</span>
+        <span class="pill">GraphQL</span>
+        <span class="pill">Authentication &amp; Authorization</span>
+        <span class="pill">JWT &amp; Refresh Tokens</span>
+        <span class="pill">Middleware Architecture</span>
+        <span class="pill">MVC Pattern</span>
+        <span class="pill">Error Handling</span>
+        <span class="pill">Input Validation</span>
+      </div>
+    </div>
+
+    <div class="skills-group">
+      <p class="skills-group-label">Realtime &amp; Messaging</p>
+      <div class="pill-row">
+        <span class="pill">Socket.IO</span>
+        <span class="pill">Real-Time Chat</span>
+        <span class="pill">Presence &amp; Typing Indicators</span>
+        <span class="pill">Read Receipts</span>
+        <span class="pill">Redis</span>
+        <span class="pill">Connection Management</span>
+      </div>
+    </div>
+
+    <div class="skills-group">
+      <p class="skills-group-label">Cloud &amp; Integrations</p>
+      <div class="pill-row">
+        <span class="pill">AWS S3</span>
+        <span class="pill">Multipart Uploads</span>
+        <span class="pill">Firebase Cloud Messaging</span>
+        <span class="pill">Nodemailer</span>
+        <span class="pill">Swagger / OpenAPI 3.0</span>
+      </div>
+    </div>
+
+    <div class="skills-group">
+      <p class="skills-group-label">Databases &amp; Dev Tools</p>
+      <div class="pill-row">
+        <span class="pill">MongoDB</span>
+        <span class="pill">Mongoose</span>
+        <span class="pill">SQL Server</span>
+        <span class="pill">Git &amp; GitHub</span>
+        <span class="pill">Docker</span>
+        <span class="pill">CI/CD Basics</span>
+        <span class="pill">AWS Fundamentals</span>
+      </div>
+    </div>
+
+    <div class="skills-group">
+      <p class="skills-group-label">Computer Science Foundations</p>
+      <div class="pill-row">
+        <span class="pill">Data Structures</span>
+        <span class="pill">Algorithms</span>
+        <span class="pill">OOP</span>
+        <span class="pill">Database Design</span>
+        <span class="pill">System Design Basics</span>
+        <span class="pill">Computer Networks</span>
+      </div>
+    </div>
+
+    <div class="skills-group">
+      <p class="skills-group-label">Extended Experience</p>
+      <div class="pill-row">
+        <span class="pill">CCNA Networking</span>
+        <span class="pill">CompTIA A+ Fundamentals</span>
+        <span class="pill">Flutter Development</span>
+        <span class="pill">MERN Stack Exposure</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<section class="section section-alt" id="process">
+  <div class="container">
+
+    <p class="eyebrow reveal">ENGINEERING WORKFLOW</p>
+
+    <h2 class="section-title reveal">
+      How I design and ship<br>
+      production-ready <span class="italic">APIs.</span>
+    </h2>
+
+    <p class="section-intro reveal">
+      I follow a structured engineering workflow for every backend system I build.
+      The goal is simple: reduce uncertainty early, enforce consistency in design,
+      and avoid production issues that usually come from skipped fundamentals.
+    </p>
+
+    <div class="process-list">
+
+      <div class="process-step reveal">
+        <span class="process-num">01</span>
+        <div class="process-content">
+          <h3>Requirements &amp; System Design</h3>
+          <p>
+            Start by defining business requirements, user roles, and system boundaries.
+            Model the resources, identify edge cases, and design the API contract
+            before writing any implementation code.
+          </p>
+          <div class="pill-row pill-row-mini">
+            <span class="pill pill-mono">requirements analysis</span>
+            <span class="pill pill-mono">system design</span>
+            <span class="pill pill-mono">API contract</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-step reveal">
+        <span class="process-num">02</span>
+        <div class="process-content">
+          <h3>Architecture &amp; Data Modeling</h3>
+          <p>
+            Design the backend architecture using scalable patterns like MVC.
+            Define database schema, relationships, and validation rules to ensure
+            maintainability and future scalability.
+          </p>
+          <div class="pill-row pill-row-mini">
+            <span class="pill pill-mono">MVC architecture</span>
+            <span class="pill pill-mono">database design</span>
+            <span class="pill pill-mono">scalability</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-step reveal">
+        <span class="process-num">03</span>
+        <div class="process-content">
+          <h3>Implementation</h3>
+          <p>
+            Build APIs using a layered structure (routes → controllers → services → models),
+            keeping business logic separated and ensuring code remains modular,
+            testable, and maintainable.
+          </p>
+          <div class="pill-row pill-row-mini">
+            <span class="pill pill-mono">Node.js</span>
+            <span class="pill pill-mono">Express.js</span>
+            <span class="pill pill-mono">layered architecture</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-step reveal">
+        <span class="process-num">04</span>
+        <div class="process-content">
+          <h3>Validation &amp; Hardening</h3>
+          <p>
+            Add production-grade reliability layers including input validation,
+            authentication, authorization, centralized error handling, and rate limiting.
+          </p>
+          <div class="pill-row pill-row-mini">
+            <span class="pill pill-mono">auth &amp; security</span>
+            <span class="pill pill-mono">error handling</span>
+            <span class="pill pill-mono">validation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-step reveal">
+        <span class="process-num">05</span>
+        <div class="process-content">
+          <h3>Deployment &amp; Observability</h3>
+          <p>
+            Deploy using containerized environments and CI/CD pipelines.
+            Monitor logs, track errors, and ensure system stability after release.
+          </p>
+          <div class="pill-row pill-row-mini">
+            <span class="pill pill-mono">Docker</span>
+            <span class="pill pill-mono">CI/CD</span>
+            <span class="pill pill-mono">AWS</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="work">
+  <div class="container">
+
+    <p class="eyebrow reveal">PROJECT PORTFOLIO</p>
+
+    <h2 class="section-title reveal">
+      A production-grade API<br>
+      built for a real <span class="italic">use case.</span>
+    </h2>
+
+    <p class="section-intro reveal">
+      A full social media backend designed and implemented following
+      production engineering standards — including data modeling, authentication,
+      real-time messaging, cloud media storage, and scalable API architecture.
+    </p>
+
+    <div class="index-list">
+
+      <a href="#project-social" class="index-row reveal">
+        <span class="index-num">01</span>
+        <span class="index-title">Social Media App Backend</span>
+        <span class="index-tag">Full Backend System</span>
+        <span class="index-desc">
+          Feature-rich backend with auth, social graph, posts, real-time chat,
+          cloud media storage, and modular API architecture.
+        </span>
+        <span class="index-arrow">↗</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section class="case-study" id="project-social">
+  <div class="container">
+
+    <div class="case-header">
+      <div class="case-header-text reveal">
+        <span class="badge badge-realtime">Social Platform</span>
+        <h2 class="case-title">Social Media App Backend</h2>
+
+        <p class="case-tagline">
+          A feature-rich backend system for a social media application — covering
+          authentication, social relationships, posts and feed, real-time one-to-one
+          and group chat, cloud media storage, and push notifications, built with a
+          modular and maintainable architecture.
+        </p>
+
+        <a href="https://github.com/mazennasse/social-media-backend"
+           class="btn btn-ghost btn-small"
+           target="_blank" rel="noopener">
+           View on GitHub ↗
+        </a>
+      </div>
+
+      <div class="response-card case-response reveal">
+        <div class="response-card-bar">
+          <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-green"></span>
+          <span class="response-card-path">GET /projects/social-media-backend</span>
+        </div>
+
+        <div class="response-card-body">
+<pre><code><span class="tok-status">200 OK</span>
+{
+  <span class="tok-key">"role"</span>: <span class="tok-string">"Backend Engineer"</span>,
+  <span class="tok-key">"context"</span>: <span class="tok-string">"production-style social platform backend"</span>,
+  <span class="tok-key">"stack"</span>: <span class="tok-string">"Node.js / Express / TypeScript / MongoDB / Redis / Socket.IO"</span>,
+  <span class="tok-key">"focus"</span>: <span class="tok-string">"auth, realtime, media, API design"</span>,
+  <span class="tok-key">"status"</span>: <span class="tok-string">"completed"</span>
+}</code></pre>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-block-title">The challenge</h3>
+      <p>
+        Design a backend that supports the full surface of a social media app —
+        identity and security, social relationships, content and feed, real-time
+        messaging, and media storage — while keeping the architecture modular,
+        consistent, and maintainable as features grow.
+      </p>
+    </div>
+
+    <div class="case-block-pair">
+      <div class="case-block reveal">
+        <h3 class="case-block-title">System design insight</h3>
+        <p>
+          The main risk in a social backend is not any single feature — it is the
+          coupling between them. Authentication, social graph, feed, chat, and media
+          all touch the same users and content. The system was designed around clear
+          module boundaries and shared service layers so each feature stays isolated
+          while reusing the same core logic.
+        </p>
+      </div>
+
+      <div class="case-block reveal">
+        <h3 class="case-block-title">Approach</h3>
+        <p>
+          The data model (User, Profile, Follow, Post, Comment, Reaction, Conversation,
+          Message, Group) was defined first with explicit relationships and privacy rules.
+          Business logic was isolated in service layers, and both REST and GraphQL were
+          exposed over the same core services to keep behavior consistent across access patterns.
+        </p>
+      </div>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-block-title">System flow</h3>
+      <div class="arch-flow">
+        <div class="arch-step"><span>Client</span></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-step"><span>REST / GraphQL</span></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-step"><span>Auth / Validation</span></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-step"><span>Controller</span></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-step"><span>Service Layer</span></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-step arch-step-db"><span>MongoDB / Redis / S3</span></div>
+      </div>
+    </div>
+
+    <div class="case-block-pair">
+      <div class="case-block reveal">
+        <h3 class="case-block-title">Key features</h3>
+        <ul class="feature-list">
+          <li>Authentication with JWT, refresh tokens, Google Sign-In, OTP &amp; two-step verification</li>
+          <li>User profiles, privacy management, follow requests, and social relationships</li>
+          <li>Posts, news feed, media attachments, mentions, reactions, comments, and replies</li>
+          <li>One-to-one &amp; group real-time chat using Socket.IO</li>
+          <li>Advanced messaging: replies, forwarding, editing, deletion, reactions, pinning, read receipts</li>
+          <li>Group management with roles, permissions, and ownership transfer</li>
+          <li>Real-time presence, online/offline status, and typing indicators</li>
+          <li>Cloud media storage on AWS S3 with multipart uploads</li>
+          <li>Redis for caching and real-time connection management</li>
+          <li>Push notifications via Firebase Cloud Messaging and email via Nodemailer</li>
+          <li>RESTful APIs &amp; GraphQL over shared services</li>
+          <li>Swagger / OpenAPI 3.0 documentation, input validation, and centralized error handling</li>
+        </ul>
+      </div>
+
+      <div class="case-block reveal">
+        <h3 class="case-block-title">Sample endpoints</h3>
+        <div class="endpoint-list">
+          <div class="endpoint-row"><span class="method method-post">POST</span><span class="endpoint-path">/api/auth/login</span></div>
+          <div class="endpoint-row"><span class="method method-post">POST</span><span class="endpoint-path">/api/auth/refresh</span></div>
+          <div class="endpoint-row"><span class="method method-get">GET</span><span class="endpoint-path">/api/posts/feed</span></div>
+          <div class="endpoint-row"><span class="method method-post">POST</span><span class="endpoint-path">/api/posts/:id/comments</span></div>
+          <div class="endpoint-row"><span class="method method-post">POST</span><span class="endpoint-path">/api/conversations</span></div>
+          <div class="endpoint-row"><span class="method method-get">GET</span><span class="endpoint-path">/api/conversations/:id/messages</span></div>
+          <div class="endpoint-row"><span class="method method-put">PUT</span><span class="endpoint-path">/api/messages/:id/read</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-block-title">Execution breakdown</h3>
+      <div class="phase-grid">
+
+        <div class="phase-card">
+          <span class="phase-label">Design</span>
+          <p>Modeled users, social graph, content, chat, and media entities with explicit relationships and privacy rules.</p>
+        </div>
+
+        <div class="phase-card">
+          <span class="phase-label">Implementation</span>
+          <p>Built modular services separating business logic from routing, exposing both REST and GraphQL over shared core logic.</p>
+        </div>
+
+        <div class="phase-card">
+          <span class="phase-label">Reliability</span>
+          <p>Added validation, centralized error handling, auth/authorization middleware, Redis caching, and real-time connection management.</p>
+        </div>
+
+        <div class="phase-card">
+          <span class="phase-label">Delivery</span>
+          <p>Documented with Swagger/OpenAPI 3.0, integrated AWS S3 multipart uploads, FCM push, and email — structured for maintainability and deployment.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="case-footer reveal">
+      <div class="pill-row">
+        <span class="pill">Node.js</span>
+        <span class="pill">Express</span>
+        <span class="pill">TypeScript</span>
+        <span class="pill">MongoDB</span>
+        <span class="pill">Mongoose</span>
+        <span class="pill">Redis</span>
+        <span class="pill">Socket.IO</span>
+        <span class="pill">GraphQL</span>
+        <span class="pill">AWS S3</span>
+        <span class="pill">Firebase</span>
+        <span class="pill">JWT</span>
+        <span class="pill">Swagger</span>
+      </div>
+
+      <a href="#all-work" class="next-project">
+        See the project overview <span>→</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section class="section section-alt" id="all-work">
+  <div class="container">
+
+    <p class="eyebrow reveal">GET /projects?scope=portfolio</p>
+
+    <h2 class="section-title reveal">
+      Engineering work,<br>structured &amp; <span class="italic">production-minded.</span>
+    </h2>
+
+    <p class="section-subtitle reveal">
+      A backend system designed around real-world constraints —
+      scalability, security, data consistency, and clean service separation.
+    </p>
+
+    <div class="project-grid">
+
+      <a href="#project-social" class="project-card reveal" data-pattern="4">
+        <div class="project-card-visual">
+          <span class="project-card-glyph">●●●</span>
+        </div>
+        <div class="project-card-body">
+          <span class="badge badge-realtime badge-sm">Social Platform</span>
+          <h3>Social Media App Backend</h3>
+          <p>Auth, social graph, posts &amp; feed, real-time chat, cloud media storage, and push notifications.</p>
+          <div class="pill-row pill-row-mini">
+            <span class="pill pill-mono">Node.js</span>
+            <span class="pill pill-mono">Socket.IO</span>
+            <span class="pill pill-mono">AWS S3</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section class="section contact-section" id="contact">
+  <div class="container">
+
+    <p class="eyebrow reveal">POST /contact</p>
+
+    <h2 class="section-title reveal">
+      Let's build systems<br>
+      that are <span class="italic">reliable.</span>
+    </h2>
+
+    <p class="section-intro reveal">
+      Backend-focused developer working on structured, scalable and maintainable APIs.
+      Open to internships and freelance opportunities.
+    </p>
+
+    <div class="contact-grid reveal">
+
+      <a href="mailto:mazennasser673@gmail.com" class="contact-row">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">mazennasser673@gmail.com</span>
+        <span class="contact-arrow">↗</span>
+      </a>
+
+      <a href="https://github.com/mazennasse" class="contact-row" target="_blank" rel="noopener">
+        <span class="contact-label">GitHub</span>
+        <span class="contact-value">github.com/mazennasse</span>
+        <span class="contact-arrow">↗</span>
+      </a>
+
+      <a href="https://www.linkedin.com/in/mazen-nasser-5a65a33a9/" class="contact-row" target="_blank" rel="noopener">
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-value">linkedin.com/in/mazen-nasser</span>
+        <span class="contact-arrow">↗</span>
+      </a>
+
+      <div class="contact-row contact-row-static">
+        <span class="contact-label">Location</span>
+        <span class="contact-value">Cairo, Egypt</span>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>Built by Mazen Nasser © 2026</p>
+    <a href="#home" class="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
