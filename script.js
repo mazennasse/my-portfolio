@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ---------- Active nav link tracking ---------- */
-  const sections = ['home','about','process','work','contact']
+  const sections = ['home','about','process','work','project-social','project-sarahah','all-work','contact']
     .map(id => document.getElementById(id))
     .filter(Boolean);
   const navLinks = document.querySelectorAll('[data-nav]');

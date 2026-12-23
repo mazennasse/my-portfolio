@@ -98,11 +98,11 @@
 I live one layer beneath it — in the routes, middleware, and database queries that decide whether it actually works.
         </p>
        <p>
-  I'm a Computer Science &amp; AI student at Cairo University, majoring in Information Systems, focused on Backend Development with Node.js and TypeScript.
+ I'm a Computer Science &amp; AI student at Cairo University, majoring in Information Systems, focused on Backend Development with Node.js and TypeScript.
 </p>
 
 <p>
-  I build backend systems and APIs, with hands-on experience in databases, authentication, and real-time communication. My work includes a Social Media Backend featuring real-time chat, media storage, and API integration.
+  I build backend systems and APIs, with hands-on experience in databases, authentication, and real-time communication. My work includes a Social Media Backend featuring real-time chat, media storage, and API integration, and a Sarahah-style anonymous feedback platform focused on security, privacy, and moderation.
 </p>
 
 <p>
@@ -112,8 +112,8 @@ I live one layer beneath it — in the routes, middleware, and database queries 
 
       <div class="about-stats reveal">
         <div class="stat-card">
-          <span class="stat-num">1</span>
-          <span class="stat-label">Full backend system shipped<br>end-to-end</span>
+          <span class="stat-num">2</span>
+          <span class="stat-label">Full backend systems shipped<br>end-to-end</span>
         </div>
         <div class="stat-card">
           <span class="stat-num">14+</span>
@@ -321,14 +321,14 @@ I live one layer beneath it — in the routes, middleware, and database queries 
     <p class="eyebrow reveal">PROJECT PORTFOLIO</p>
 
     <h2 class="section-title reveal">
-      A production-grade API<br>
-      built for a real <span class="italic">use case.</span>
+      Production-grade APIs<br>
+      built for real <span class="italic">use cases.</span>
     </h2>
 
     <p class="section-intro reveal">
-      A full social media backend designed and implemented following
-      production engineering standards — including data modeling, authentication,
-      real-time messaging, cloud media storage, and scalable API architecture.
+      Backend systems designed and implemented following production engineering
+      standards — including data modeling, authentication, real-time messaging,
+      cloud media storage, privacy controls, and scalable API architecture.
     </p>
 
     <div class="index-list">
@@ -340,6 +340,17 @@ I live one layer beneath it — in the routes, middleware, and database queries 
         <span class="index-desc">
           Feature-rich backend with auth, social graph, posts, real-time chat,
           cloud media storage, and modular API architecture.
+        </span>
+        <span class="index-arrow">↗</span>
+      </a>
+
+      <a href="#project-sarahah" class="index-row reveal">
+        <span class="index-num">02</span>
+        <span class="index-title">Sarahah — Anonymous Feedback Platform</span>
+        <span class="index-tag">Backend API</span>
+        <span class="index-desc">
+          Anonymous messaging and feedback backend with JWT/Google/OTP auth,
+          privacy controls, polls, and rule-based moderation.
         </span>
         <span class="index-arrow">↗</span>
       </a>
@@ -515,8 +526,184 @@ I live one layer beneath it — in the routes, middleware, and database queries 
         <span class="pill">Swagger</span>
       </div>
 
+      <a href="#project-sarahah" class="next-project">
+        See the Sarahah project <span>→</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section class="case-study case-study-alt" id="project-sarahah">
+  <div class="container">
+
+    <div class="case-header">
+      <div class="case-header-text reveal">
+        <span class="badge badge-security">Privacy &amp; Security</span>
+        <h2 class="case-title">Sarahah — Anonymous Feedback Platform</h2>
+
+        <p class="case-tagline">
+          A backend system for anonymous messaging and feedback — built to go beyond
+          basic CRUD with JWT, Google Sign-In and OTP authentication, configurable
+          privacy controls, anonymous questions and polls, public replies, and
+          rule-based content moderation.
+        </p>
+
+        <a href="https://github.com/mazennasse/SARAHA-APP"
+           class="btn btn-ghost btn-small"
+           target="_blank" rel="noopener">
+           View on GitHub ↗
+        </a>
+      </div>
+
+      <div class="response-card case-response reveal">
+        <div class="response-card-bar">
+          <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-green"></span>
+          <span class="response-card-path">GET /projects/sarahah</span>
+        </div>
+
+        <div class="response-card-body">
+<pre><code><span class="tok-status">200 OK</span>
+{
+  <span class="tok-key">"role"</span>: <span class="tok-string">"Backend Engineer"</span>,
+  <span class="tok-key">"context"</span>: <span class="tok-string">"anonymous feedback &amp; messaging backend"</span>,
+  <span class="tok-key">"stack"</span>: <span class="tok-string">"Node.js / Express / MongoDB / Mongoose / Redis / Zod / JWT"</span>,
+  <span class="tok-key">"focus"</span>: <span class="tok-string">"security, privacy, moderation, API design"</span>,
+  <span class="tok-key">"status"</span>: <span class="tok-string">"completed"</span>
+}</code></pre>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-block-title">The challenge</h3>
+      <p>
+        Build an anonymous feedback platform where messages are intentionally
+        unlinked from the sender, while still supporting authentication, privacy
+        settings, reactions, public replies, questions and polls — and keeping
+        the API secure, maintainable, and safe from abuse.
+      </p>
+    </div>
+
+    <div class="case-block-pair">
+      <div class="case-block reveal">
+        <h3 class="case-block-title">System design insight</h3>
+        <p>
+          Anonymity and accountability pull in opposite directions. The system
+          separates identity from message ownership, uses authentication for
+          platform access, and applies privacy rules at the query and response
+          layers so anonymous content never leaks sender identity. Moderation
+          runs as a rule-based layer before content is stored or surfaced.
+        </p>
+      </div>
+
+      <div class="case-block reveal">
+        <h3 class="case-block-title">Approach</h3>
+        <p>
+          Defined the data model around users, anonymous messages, reactions,
+          questions, polls, and responses. Business logic was isolated in service
+          layers, input validation was enforced with Zod, and security middleware
+          (Helmet, CORS, rate limiting) was applied globally. Redis supports
+          caching and atomic response-limit handling under concurrent requests.
+        </p>
+      </div>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-block-title">System flow</h3>
+      <div class="arch-flow">
+        <div class="arch-step"><span>Client</span></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-step"><span>REST API</span></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-step"><span>Auth / Zod Validation</span></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-step"><span>Moderation Rules</span></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-step"><span>Service Layer</span></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-step arch-step-db"><span>MongoDB / Redis</span></div>
+      </div>
+    </div>
+
+    <div class="case-block-pair">
+      <div class="case-block reveal">
+        <h3 class="case-block-title">Key features</h3>
+        <ul class="feature-list">
+          <li>Authentication with JWT, Google Sign-In, and OTP verification</li>
+          <li>Anonymous messaging with reactions, pinning, archiving, and read status</li>
+          <li>Configurable messaging privacy controls</li>
+          <li>Anonymous questions and polls — open-ended and multiple-choice</li>
+          <li>Expiration dates and response limits</li>
+          <li>Atomic response-limit handling to prevent exceeding limits under concurrent requests</li>
+          <li>Public replies and message sharing</li>
+          <li>Rule-based content moderation for spam and abusive patterns</li>
+          <li>Input validation with Zod and protected routes</li>
+          <li>Security middleware, rate limiting, Helmet, and CORS</li>
+          <li>Redis integration for caching and atomic operations</li>
+          <li>OpenAPI documentation with Swagger UI</li>
+        </ul>
+      </div>
+
+      <div class="case-block reveal">
+        <h3 class="case-block-title">Sample endpoints</h3>
+        <div class="endpoint-list">
+          <div class="endpoint-row"><span class="method method-post">POST</span><span class="endpoint-path">/api/auth/register</span></div>
+          <div class="endpoint-row"><span class="method method-post">POST</span><span class="endpoint-path">/api/auth/login</span></div>
+          <div class="endpoint-row"><span class="method method-post">POST</span><span class="endpoint-path">/api/auth/google</span></div>
+          <div class="endpoint-row"><span class="method method-post">POST</span><span class="endpoint-path">/api/messages</span></div>
+          <div class="endpoint-row"><span class="method method-get">GET</span><span class="endpoint-path">/api/messages</span></div>
+          <div class="endpoint-row"><span class="method method-post">POST</span><span class="endpoint-path">/api/questions</span></div>
+          <div class="endpoint-row"><span class="method method-post">POST</span><span class="endpoint-path">/api/polls/:id/responses</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-block-title">Execution breakdown</h3>
+      <div class="phase-grid">
+
+        <div class="phase-card">
+          <span class="phase-label">Design</span>
+          <p>Modeled users, anonymous messages, reactions, questions, polls, and responses with explicit privacy boundaries.</p>
+        </div>
+
+        <div class="phase-card">
+          <span class="phase-label">Implementation</span>
+          <p>Built layered REST services with Zod validation, JWT/Google/OTP auth, and Redis-backed atomic limits.</p>
+        </div>
+
+        <div class="phase-card">
+          <span class="phase-label">Reliability</span>
+          <p>Added Helmet, CORS, rate limiting, centralized error handling, and rule-based moderation before content is stored.</p>
+        </div>
+
+        <div class="phase-card">
+          <span class="phase-label">Delivery</span>
+          <p>Documented with OpenAPI and Swagger UI, structured for maintainability, security, and scalable API behavior.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="case-footer reveal">
+      <div class="pill-row">
+        <span class="pill">Node.js</span>
+        <span class="pill">Express</span>
+        <span class="pill">JavaScript</span>
+        <span class="pill">MongoDB</span>
+        <span class="pill">Mongoose</span>
+        <span class="pill">Redis</span>
+        <span class="pill">Zod</span>
+        <span class="pill">JWT</span>
+        <span class="pill">Swagger / OpenAPI</span>
+        <span class="pill">Helmet</span>
+        <span class="pill">CORS</span>
+        <span class="pill">Rate Limiting</span>
+      </div>
+
       <a href="#all-work" class="next-project">
-        See the project overview <span>→</span>
+        See all projects <span>→</span>
       </a>
     </div>
 
@@ -533,7 +720,7 @@ I live one layer beneath it — in the routes, middleware, and database queries 
     </h2>
 
     <p class="section-subtitle reveal">
-      A backend system designed around real-world constraints —
+      Backend systems designed around real-world constraints —
       scalability, security, data consistency, and clean service separation.
     </p>
 
@@ -551,6 +738,22 @@ I live one layer beneath it — in the routes, middleware, and database queries 
             <span class="pill pill-mono">Node.js</span>
             <span class="pill pill-mono">Socket.IO</span>
             <span class="pill pill-mono">AWS S3</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#project-sarahah" class="project-card reveal" data-pattern="2">
+        <div class="project-card-visual">
+          <span class="project-card-glyph">✦ ✦ ✦</span>
+        </div>
+        <div class="project-card-body">
+          <span class="badge badge-security badge-sm">Privacy &amp; Security</span>
+          <h3>Sarahah — Anonymous Feedback</h3>
+          <p>Anonymous messaging and feedback backend with JWT/Google/OTP auth, privacy controls, polls, and moderation.</p>
+          <div class="pill-row pill-row-mini">
+            <span class="pill pill-mono">Node.js</span>
+            <span class="pill pill-mono">Redis</span>
+            <span class="pill pill-mono">Zod</span>
           </div>
         </div>
       </a>

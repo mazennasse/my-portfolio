@@ -763,9 +763,18 @@ a:focus-visible, button:focus-visible{
 }
 .back-to-top:hover{ color:var(--accent); }
 
+/* ============ SARAHAH CASE STUDY (added) ============ */
+#project-sarahah{
+  border-top:1px solid var(--border);
+}
+#project-sarahah .badge-security{
+  color:var(--delete);
+  background:var(--delete-bg);
+}
+
 /* ===================================================================
    RESPONSIVE
-   =================================================================== */
+   ==================================================================== */
 @media (max-width: 1024px){
   .about-grid{ grid-template-columns:1fr; }
   .about-stats{ flex-direction:row; flex-wrap:wrap; }

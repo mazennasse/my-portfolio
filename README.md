@@ -15,8 +15,9 @@ I enjoy building backend systems, designing APIs, and developing reliable applic
 - **Skills:** Technologies and tools I work with.
 - **Process:** My approach to backend development.
 - **Projects:** Selected development projects.
+  - Social Media App Backend
+  - Sarahah — Anonymous Feedback Platform
 - **Contact:** Professional contact information.
-
 
 ## Features
 
@@ -29,7 +30,7 @@ I enjoy building backend systems, designing APIs, and developing reliable applic
 ## Contact
 
 - **GitHub:** [mazennasse](https://github.com/mazennasse)
-- **LinkedIn:** [Mazen Nasser](https://www.linkedin.com/in/mazen-nasser-5a65a33a/)
+- **LinkedIn:** [Mazen Nasser](https://www.linkedin.com/in/mazen-nasser-5a65a33a9/)
 - **Email:** mazennasser673@gmail.com
 
 ---
